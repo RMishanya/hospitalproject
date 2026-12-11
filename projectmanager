@@ -1,5 +1,6 @@
 #include<stdio.h>
 int main(){
 printf("print hospital bill");
+printf("print medicine");
 return 0;
 }
