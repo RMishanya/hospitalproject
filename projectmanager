@@ -4,5 +4,6 @@ printf("print hospital bill");
 printf("print medicine");
 printf("doctor consultation");
 printf("scanning and x ray fees");
+printf("MRI report");
 return 0;
 }
